@@ -27,7 +27,7 @@ Digital communication exposes children to risks such as cyberbullying, abusive l
 
 Existing parental controls regulate access to communication, while blocking and reporting provide reactive safeguards.
 
-**This presents an opportunity to complement existing safeguards with pre-emptive, bidirectional safety interventions while preserving child safety, privacy and autonomy.**
+**This presents an opportunity to complement existing safeguards with pre-emptive, bidirectional safety interventions at message level while preserving child safety, privacy and autonomy.**
 
 ## 3. Academic Literature Review
 
