@@ -7,6 +7,14 @@
 
 ---
 
+## Project Context
+
+WhatsApp Child Safety was **conceptualised, designed and built by Aditi Moudgalya** as an independent project exploring Responsible AI for children growing up in an exceedingly digital era.
+
+The project explores child safety in digital communication through academic literature review, analysis of WhatsApp's existing parental safeguards, identification of message-level safety gaps, Responsible AI design, functional MVP development through vibe coding, scenario-based testing and prioritisation of future enhancements.
+
+---
+
 ## Live MVP
 
 [**Launch WhatsApp Child Safety — Interactive MVP**](https://whatsappchildsafety.figma.site)
