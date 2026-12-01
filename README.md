@@ -256,7 +256,7 @@ Future enhancements are prioritised as **P0** — essential prerequisites for re
 | Priority | Technological | Child Psychology & Safeguarding | Responsible AI & Validation | Product Expansion | Platform Integration |
 |---|---|---|---|---|---|
 | **P0** | LLM Integration & Context-Aware Moderation<br><br>Privacy-Preserving Architecture<br><br>AI Evaluation & Optimisation | Safeguarding Against Unsafe Guardians | Real-World Validation | — | — |
-| **P1** | — | Age-Adaptive Safeguards | — | Group & Community Moderation<br><br>Multilingual & Cultural Intelligence<br><br>Multimodal Moderation | WhatsApp Integration |
+| **P1** | — | Age-Adaptive Safeguards | — | Group & Community Moderation<br><br>Multilingual & Cultural Intelligence<br><br>Multimodal Moderation | Guardian Account Linking & WhatsApp Integration |
 | **P2** | — | Behavioural Pattern Recognition | — | Intelligent Parental Alerts | — |
 
 ---
