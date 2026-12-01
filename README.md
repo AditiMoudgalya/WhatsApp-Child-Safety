@@ -254,10 +254,3 @@ Future enhancements are prioritised as **P0** — essential prerequisites for re
 | **P2** | — | Behavioural Pattern Recognition | — | Intelligent Parental Alerts | — |
 
 ---
-
-**WhatsApp Child Safety**
-
-*Pre-emptive Responsible AI for Digital Childhoods*
-
-**Concept & Prototype by Aditi Moudgalya**
-
