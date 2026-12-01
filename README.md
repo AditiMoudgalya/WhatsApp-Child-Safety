@@ -15,14 +15,6 @@ The project explores child safety in digital communication through academic lite
 
 ---
 
-## Live MVP
-
-[**Launch WhatsApp Child Safety — Interactive MVP**](https://whatsappchildsafety.figma.site)
-
-**Recommended Viewing Experience:** The MVP is optimised for both desktop and mobile devices. Desktop viewing is recommended for the parallel three-screen interactive demonstration.
-
----
-
 ## 1. Product Overview
 
 WhatsApp Child Safety is an independent Pre-emptive Responsible AI product concept and functional MVP designed to explore safer digital communication for children.
@@ -173,6 +165,12 @@ WhatsApp's official Help Centre documentation was reviewed to understand its exi
 ### 5.2 Product Differentiation
 
 **Building upon WhatsApp's existing account-level parental controls, the proposed MVP introduces pre-emptive, bidirectional message-level safety interventions, complemented by parental alerts and human oversight.**
+
+## Live MVP
+
+[**Launch WhatsApp Child Safety — Interactive MVP**](https://whatsappchildsafety.figma.site)
+
+**Recommended Viewing Experience:** The MVP is optimised for both desktop and mobile devices. Desktop viewing is recommended for the parallel three-screen interactive demonstration.
 
 ## 6. MVP Features
 
